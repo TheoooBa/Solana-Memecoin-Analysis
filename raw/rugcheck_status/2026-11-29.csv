@@ -167,3 +167,4 @@ Bg1renD87nGyhsUZXwuJaNamffPtWHo5MwKezohUCuhi,2026-11-29T13:59:45.862357+00:00,fe
 Bg1renD87nGyhsUZXwuJaNamffPtWHo5MwKezohUCuhi,2026-11-29T14:14:13.947567+00:00,fetch_failed,"rugcheck_report: échec après 5 tentatives (HTTPSConnectionPool(host='api.rugcheck.xyz', port=443): Read timed out. (read timeout=15.0))",2
 Bg1renD87nGyhsUZXwuJaNamffPtWHo5MwKezohUCuhi,2026-11-29T14:14:13.947567+00:00,unavailable,3 échecs cumulés,2
 Gzyx2RqzUyP3zkMQDM8QfmKsWvhojHMufPDqWEv1cBNk,2026-11-29T14:28:56.050722+00:00,fetch_failed,"rugcheck_report: échec après 5 tentatives (HTTPSConnectionPool(host='api.rugcheck.xyz', port=443): Read timed out. (read timeout=15.0))",2
+Gzyx2RqzUyP3zkMQDM8QfmKsWvhojHMufPDqWEv1cBNk,2026-11-29T14:45:09.657269+00:00,fetch_failed,"rugcheck_report: échec après 5 tentatives (HTTPSConnectionPool(host='api.rugcheck.xyz', port=443): Read timed out. (read timeout=15.0))",2
