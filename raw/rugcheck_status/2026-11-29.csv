@@ -159,3 +159,4 @@ FrevQAxZ9bRWiUeCFyfQBfp3ktp9b9Sz2qjqVdaWJ3K8,2026-11-29T10:43:11.350936+00:00,un
 2fWrhLRHDRQcSWLESRYMUvpJChaVJuMHkob5Q3i4pTF5,2026-11-29T12:36:12.154830+00:00,unavailable,3 échecs cumulés,2
 5AhK5zw9SARtrRwbvoy4zfoRavnJs7wdWDjZX8rsvipf,2026-11-29T12:49:03.055406+00:00,fetch_failed,"rugcheck_report: échec après 5 tentatives (HTTPSConnectionPool(host='api.rugcheck.xyz', port=443): Read timed out. (read timeout=15.0))",2
 Fsrt6eBnQ5sBbiEgoFK7JPuPgRDP2tMpPTmAsbYsJpmx,2026-11-29T13:03:15.228812+00:00,fetch_failed,"rugcheck_report: échec après 5 tentatives (HTTPSConnectionPool(host='api.rugcheck.xyz', port=443): Read timed out. (read timeout=15.0))",2
+Fsrt6eBnQ5sBbiEgoFK7JPuPgRDP2tMpPTmAsbYsJpmx,2026-11-29T13:17:56.042827+00:00,fetch_failed,"rugcheck_report: échec après 5 tentatives (HTTPSConnectionPool(host='api.rugcheck.xyz', port=443): Read timed out. (read timeout=15.0))",2
