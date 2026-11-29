@@ -65,3 +65,6 @@ Ch2EKrPQ9BVm9uwDMdBudHMyshXTADwCcfSPawfSLFBP,2026-11-29T05:12:49.261165+00:00,fe
 Ch2EKrPQ9BVm9uwDMdBudHMyshXTADwCcfSPawfSLFBP,2026-11-29T05:12:49.261165+00:00,unavailable,3 échecs cumulés,2
 sW7FRvdvM3X9qo3ExrPazNLMXtWwuPxcesPKTkBRRFM,2026-11-29T05:12:55.220295+00:00,fetch_failed,"rugcheck_report: HTTP 400 non transitoire : {""error"":""unable to generate report""}",2
 sW7FRvdvM3X9qo3ExrPazNLMXtWwuPxcesPKTkBRRFM,2026-11-29T05:12:55.220295+00:00,unavailable,3 échecs cumulés,2
+GAaKFyucuHwGL7BftDYHwprEMF7dDesMM1FBs2oEz54U,2026-11-29T05:27:15.557307+00:00,fetch_failed,"rugcheck_report: HTTP 400 non transitoire : {""error"":""unable to generate report""}",2
+EKTM8nVkwdbW19KcqwhzFqN1uS6KLGGfkiAFVzrdEteV,2026-11-29T05:27:25.331879+00:00,fetch_failed,"rugcheck_report: HTTP 400 non transitoire : {""error"":""unable to generate report""}",2
+FUuCHSZhUhqBYXE5ajG5K563UQqQbtMv94CxC7Ri7cnt,2026-11-29T05:27:33.353187+00:00,fetch_failed,"rugcheck_report: HTTP 400 non transitoire : {""error"":""unable to generate report""}",2
