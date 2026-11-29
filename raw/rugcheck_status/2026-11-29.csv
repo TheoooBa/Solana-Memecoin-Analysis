@@ -125,3 +125,6 @@ A7hw9g3Jczdqcxe2KftfuX4cMwjefjjdrwv6roVSPHoe,2026-11-29T07:26:05.505810+00:00,un
 6TUXZEGzCoA192v5WYtiBuPFXxGS1MKhtXBvSi2dmiiN,2026-11-29T08:57:10.814802+00:00,unavailable,3 échecs cumulés,2
 9gLoTiEjBZ4SbWg2bVCTVHyiC8dj3ZYr3L1MAKZjQpD2,2026-11-29T08:57:18.404907+00:00,fetch_failed,"rugcheck_report: HTTP 400 non transitoire : {""error"":""unable to generate report""}",2
 9gLoTiEjBZ4SbWg2bVCTVHyiC8dj3ZYr3L1MAKZjQpD2,2026-11-29T08:57:18.404907+00:00,unavailable,3 échecs cumulés,2
+CpaX5oMNouC5e5K6un4tGpZU1JMyZ5dmDnV3nWg5XXmQ,2026-11-29T09:12:43.929418+00:00,fetch_failed,"rugcheck_report: HTTP 400 non transitoire : {""error"":""unable to generate report""}",2
+C16dwf5VCsNwfy5jtWmGbusrWqYyE7dWg9fQdp6LTLGp,2026-11-29T09:12:49.678933+00:00,fetch_failed,"rugcheck_report: HTTP 400 non transitoire : {""error"":""unable to generate report""}",2
+HxbHSnEGVnsGZ3U79A4V1h2p41Z6W1SZQhxp2VNUFq2B,2026-11-29T09:12:57.092217+00:00,fetch_failed,"rugcheck_report: HTTP 400 non transitoire : {""error"":""unable to generate report""}",2
