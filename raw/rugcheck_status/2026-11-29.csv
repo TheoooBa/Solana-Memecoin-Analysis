@@ -1,0 +1,3 @@
+pool_address,event_at_utc,event_type,detail,schema_version
+9au7NoPRnVatWbgvK1ruMMs77sMscD3mAMkgchzgkL8D,2026-11-29T00:34:01.698518+00:00,fetch_failed,"rugcheck_report: échec après 5 tentatives (HTTPSConnectionPool(host='api.rugcheck.xyz', port=443): Read timed out. (read timeout=15.0))",2
+9au7NoPRnVatWbgvK1ruMMs77sMscD3mAMkgchzgkL8D,2026-11-29T00:34:01.698518+00:00,unavailable,3 échecs cumulés,2
