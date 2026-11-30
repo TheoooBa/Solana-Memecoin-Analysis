@@ -22,3 +22,6 @@ F1gNSn8vnqoS2EgJgfvCYQvryET7iFMeX3t1orfbtEhJ,2026-11-30T02:06:08.762118+00:00,un
 DaYSzXnPBTFe2gVhNMy9yQ3xbMkXPDbVScNynFgqaGdt,2026-11-30T02:06:55.484089+00:00,fetch_failed,rugcheck_report: échec définitif après 5 tentatives (HTTP 502),2
 DaYSzXnPBTFe2gVhNMy9yQ3xbMkXPDbVScNynFgqaGdt,2026-11-30T02:18:43.397414+00:00,fetch_failed,rugcheck_report: échec définitif après 5 tentatives (HTTP 502),2
 FA2wage4WKTwYgtPmkaxsegNYze7Anje4bYzZLHyMTkA,2026-11-30T02:19:30.164918+00:00,fetch_failed,rugcheck_report: échec définitif après 5 tentatives (HTTP 502),2
+DaYSzXnPBTFe2gVhNMy9yQ3xbMkXPDbVScNynFgqaGdt,2026-11-30T02:32:44.253830+00:00,fetch_failed,rugcheck_report: échec définitif après 5 tentatives (HTTP 502),2
+DaYSzXnPBTFe2gVhNMy9yQ3xbMkXPDbVScNynFgqaGdt,2026-11-30T02:32:44.253830+00:00,unavailable,3 échecs cumulés,2
+FA2wage4WKTwYgtPmkaxsegNYze7Anje4bYzZLHyMTkA,2026-11-30T02:33:31.030806+00:00,fetch_failed,rugcheck_report: échec définitif après 5 tentatives (HTTP 502),2
