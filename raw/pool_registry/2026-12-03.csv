@@ -1,0 +1,6 @@
+pool_address,network,dex,group,discovered_at_utc,pool_created_at,reason,sampling_probability,tracking_until_utc,base_token_address,schema_version
+FHVpyKpf2GfQTC86jRFkRHq6a2tyiDRgk9NkzfDhhyPv,solana,PumpSwap,trending,2026-12-03T00:04:10.440062+00:00,2026-12-02T03:05:48Z,trending_rank_20,1.0,2026-12-05T00:04:10.440062+00:00,EtzMaomH5GXYsJjpJ2wXTC1BmMkpFfk8Xu8GXBgkpump,2
+5gF9ko7t2MTvLn6XHkw4NuyRM8Hctp16eahJ4Ja62U9m,solana,Pump.fun,random_new,2026-12-03T00:04:10.440062+00:00,2026-12-03T00:03:13Z,new_pools_sampled_p=0.25,0.25,2026-12-05T00:04:10.440062+00:00,CgzURKgAi1fY3bgAzJUFrQegJzzwCWMVnV1GATzhpump,2
+A55rdZ2RHWgKupymYRe3tQ4bmt8Kwyuov5qzWxfpDQrb,solana,Pump.fun,random_new,2026-12-03T00:04:10.440062+00:00,2026-12-03T00:03:06Z,new_pools_sampled_p=0.25,0.25,2026-12-05T00:04:10.440062+00:00,7bnYRxB5fPsfDzX7fSY8UDTQVfXWhpxinug9ZwXapump,2
+AWRk14sgjU77R2aWjveakY4zhAmpa4ykkGXWfVCgEmYe,solana,Meteora DAMM V2,random_new,2026-12-03T00:04:10.440062+00:00,2026-12-03T00:02:58Z,new_pools_sampled_p=0.25,0.25,2026-12-05T00:04:10.440062+00:00,DqZnh7hyAc4eE3fymZpiM3ig81u696u2vAZsUp5ThEhp,2
+DUCvzb6cAA3syGz8VZ9tkca5XT4L6Q3Bic4zVZdWQKVZ,solana,Pump.fun,random_new,2026-12-03T00:04:10.440062+00:00,2026-12-03T00:02:54Z,new_pools_sampled_p=0.25,0.25,2026-12-05T00:04:10.440062+00:00,BkGAJuowLSB4KEg45tDTSkyvdEkj1JCMdtXEneMrpump,2
