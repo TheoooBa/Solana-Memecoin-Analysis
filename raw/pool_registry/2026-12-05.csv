@@ -1,0 +1,3 @@
+pool_address,network,dex,group,discovered_at_utc,pool_created_at,reason,sampling_probability,tracking_until_utc,base_token_address,schema_version
+BE5Kuun6X7Q85Uh59qcSww2s9McJ726AAh58KLjFMDdd,solana,Pump.fun,random_new,2026-12-05T00:07:15.277999+00:00,2026-12-05T00:05:38Z,new_pools_sampled_p=0.25,0.25,2026-12-07T00:07:15.277999+00:00,BfqWJmeTisc38AoUad32YjpjMoFFw7QY9GXAoJaXpump,2
+E32AFDtZpdeTmtuxfExgYR8eCj3Z1uhdZsa2rzkYLLJF,solana,Pump.fun,random_new,2026-12-05T00:07:15.277999+00:00,2026-12-05T00:04:51Z,new_pools_sampled_p=0.25,0.25,2026-12-07T00:07:15.277999+00:00,31YwAVjM2pjaS6VcuxQwcQmJzHxEU9QTS2LQTYq1pump,2
