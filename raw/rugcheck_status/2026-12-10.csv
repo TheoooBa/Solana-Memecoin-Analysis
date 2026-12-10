@@ -1,0 +1,2 @@
+pool_address,event_at_utc,event_type,detail,schema_version
+CJaaCQSNREmRVrcPXGBRgbLy9mreWGuwsMDrHTEBujqs,2026-12-10T00:57:59.490413+00:00,fetch_failed,"rugcheck_report: HTTP 400 non transitoire : {""error"":""unable to generate report""}",2
