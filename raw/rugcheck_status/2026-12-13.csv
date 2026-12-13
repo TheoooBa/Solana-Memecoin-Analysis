@@ -2,3 +2,4 @@ pool_address,event_at_utc,event_type,detail,schema_version
 2xNh1zXnfsw2JNBE2mYSjUKYcQUFQctEzc9WF8yzbFfr,2026-12-13T12:28:39.015642+00:00,fetch_failed,"rugcheck_report: HTTP 400 non transitoire : {""error"":""unable to generate report""}",2
 EvQPHZ7UgRaobe5GpBhUTt1Kyd3Sk8HGe88yzGsPaQ5w,2026-12-13T13:27:29.662117+00:00,fetch_failed,"rugcheck_report: HTTP 400 non transitoire : {""error"":""unable to generate report""}",2
 4GpkMEVkKjC7SMvCWgPYtYs4x2vEDH8azbijKBc1J6bP,2026-12-13T16:30:47.075168+00:00,fetch_failed,"rugcheck_report: HTTP 400 non transitoire : {""error"":""unable to generate report""}",2
+4GpkMEVkKjC7SMvCWgPYtYs4x2vEDH8azbijKBc1J6bP,2026-12-13T16:43:03.771356+00:00,fetch_failed,"rugcheck_report: HTTP 400 non transitoire : {""error"":""unable to generate report""}",2
