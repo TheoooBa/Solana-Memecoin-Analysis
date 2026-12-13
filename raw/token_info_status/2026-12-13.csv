@@ -1,0 +1,2 @@
+pool_address,event_at_utc,event_type,detail,schema_version
+2f2Ur1bPQsBVwCW926vejPCjYnBDka3WjCvziH8NrWPb,2026-12-13T19:43:06.825966+00:00,fetch_failed,token_info: échec définitif après 5 tentatives (HTTP 429),2
