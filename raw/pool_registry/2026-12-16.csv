@@ -1,0 +1,5 @@
+pool_address,network,dex,group,discovered_at_utc,pool_created_at,reason,sampling_probability,tracking_until_utc,base_token_address,schema_version
+GP9GYvdv3PLofvxXvYZoAoVSg4raAmSsHsx4wHnH6Drc,solana,Pump.fun,random_new,2026-12-16T00:05:05.132095+00:00,2026-12-16T00:04:31Z,new_pools_sampled_p=0.25,0.25,2026-12-18T00:05:05.132095+00:00,H5MQGreDWczVuUz5vZNY46kSoL3YTBGF9NG85rCfpump,2
+Cs9BwLeyWnpWEZD4XxhxbPv2tcQCYsmxm4SjdfGyi9Tb,solana,Pump.fun,random_new,2026-12-16T00:05:05.132095+00:00,2026-12-16T00:04:21Z,new_pools_sampled_p=0.25,0.25,2026-12-18T00:05:05.132095+00:00,2VA3JodDFpEjhRZamcU7Qz3TYoR8G5YrYsWd3RNtNuNQ,2
+4QuYz4f6sqDLk9FzXkrArCpnC5DQ4gF81pHDres1iR9Z,solana,Pump.fun,random_new,2026-12-16T00:05:05.132095+00:00,2026-12-16T00:04:08Z,new_pools_sampled_p=0.25,0.25,2026-12-18T00:05:05.132095+00:00,81JA5Fey5mxAhLLp6BvnWBwys7Tc41ycDJAUDAsXPavY,2
+3Ky7CQkoq4UApzazXEoNDHAjhBpErM8pCtY7FFudhdmY,solana,Pump.fun,random_new,2026-12-16T00:05:05.132095+00:00,2026-12-16T00:04:08Z,new_pools_sampled_p=0.25,0.25,2026-12-18T00:05:05.132095+00:00,Df8QCvsmK5TLJ5UgyGjBNrdnjM79i8nqD7pWqwtepump,2
